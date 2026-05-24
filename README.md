@@ -67,7 +67,7 @@ import os
 os.environ["DJANGO_DEBUG"] = "False"
 os.environ["DJANGO_ALLOWED_HOSTS"] = "yourusername.pythonanywhere.com"
 os.environ["DJANGO_CSRF_TRUSTED_ORIGINS"] = "https://yourusername.pythonanywhere.com"
-os.environ["CORS_ALLOWED_ORIGINS"] = "https://your-vercel-app.vercel.app"
+os.environ["CORS_ALLOWED_ORIGINS"] = "https://pelec-305-quiz3-six.vercel.app"
 ```
 
 4. In the PythonAnywhere Web tab, set:
@@ -101,5 +101,10 @@ Environment Variable: VITE_API_URL=https://yourusername.pythonanywhere.com/api/t
 ```
 
 After both deploys are live, update `CORS_ALLOWED_ORIGINS` in the
-PythonAnywhere WSGI file to the final Vercel URL and reload the PythonAnywhere
-web app.
+PythonAnywhere WSGI file to:
+
+```text
+https://pelec-305-quiz3-six.vercel.app
+```
+
+Then reload the PythonAnywhere web app.

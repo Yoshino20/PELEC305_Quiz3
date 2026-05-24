@@ -21,7 +21,7 @@ os.environ.setdefault("DJANGO_SETTINGS_MODULE", "backend.settings")
 os.environ["DJANGO_DEBUG"] = "False"
 os.environ["DJANGO_ALLOWED_HOSTS"] = f"{USERNAME}.pythonanywhere.com"
 os.environ["DJANGO_CSRF_TRUSTED_ORIGINS"] = f"https://{USERNAME}.pythonanywhere.com"
-os.environ["CORS_ALLOWED_ORIGINS"] = "https://your-vercel-app.vercel.app"
+os.environ["CORS_ALLOWED_ORIGINS"] = "https://pelec-305-quiz3-six.vercel.app"
 
 from django.core.wsgi import get_wsgi_application
 
